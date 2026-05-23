@@ -1,0 +1,54 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: #0f0e17; color: #fffffe; font-family: 'Segoe UI', sans-serif; min-height: 100vh; }
+
+.app { max-width: 680px; margin: 0 auto; padding: 2rem 1rem; text-align: center; }
+h1 { font-size: 2.2rem; margin-bottom: 0.5rem; color: #fffffe; }
+.subtitle { color: #a7a9be; margin-bottom: 2rem; font-size: 1rem; }
+
+.controls { display: flex; gap: 0.5rem; flex-wrap: wrap; justify-content: center; margin-bottom: 1rem; }
+.controls input { flex: 1; min-width: 260px; padding: 0.75rem 1rem; border-radius: 8px; border: 1px solid #333; background: #1a1a2e; color: #fff; font-size: 1rem; outline: none; }
+.controls input:focus { border-color: #ff8906; }
+.controls select { padding: 0.75rem; border-radius: 8px; border: 1px solid #333; background: #1a1a2e; color: #fff; cursor: pointer; }
+.controls button { padding: 0.75rem 1.5rem; background: #ff8906; color: #0f0e17; border: none; border-radius: 8px; font-weight: bold; font-size: 1rem; cursor: pointer; transition: opacity 0.2s; }
+.controls button:disabled { opacity: 0.5; cursor: not-allowed; }
+
+.error { color: #e94560; margin-bottom: 1rem; font-size: 0.95rem; }
+
+.progress-section { margin-bottom: 1.5rem; }
+.progress-bar { height: 8px; background: #1a1a2e; border-radius: 4px; overflow: hidden; margin-bottom: 0.5rem; }
+.progress-fill { height: 100%; background: linear-gradient(90deg, #4ecca3, #ff8906); transition: width 0.4s ease; }
+.progress-text { color: #a7a9be; font-size: 0.85rem; }
+
+.card-wrapper { margin-bottom: 1.5rem; }
+.card-meta { display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.75rem; color: #a7a9be; font-size: 0.85rem; }
+.diff-badge { padding: 3px 12px; border-radius: 20px; font-size: 0.75rem; font-weight: bold; color: #0f0e17; }
+
+.flashcard { width: 100%; min-height: 240px; cursor: pointer; position: relative; transform-style: preserve-3d; transition: transform 0.55s ease; }
+.flashcard.flipped { transform: rotateY(180deg); }
+
+.card-front, .card-back {
+  position: absolute; width: 100%; min-height: 240px; backface-visibility: hidden;
+  border-radius: 16px; display: flex; flex-direction: column; justify-content: center;
+  align-items: center; padding: 2rem; gap: 1rem; text-align: center;
+}
+.card-front { background: #1a1a2e; border: 1px solid #2a2a4a; }
+.card-back { background: #16213e; border: 1px solid #0f3460; transform: rotateY(180deg); }
+.card-label { font-size: 0.7rem; letter-spacing: 3px; color: #ff8906; font-weight: bold; }
+.card-text { font-size: 1.05rem; line-height: 1.7; color: #fffffe; max-width: 90%; }
+.card-hint { font-size: 0.8rem; color: #555; margin-top: 0.5rem; }
+
+.action-buttons { display: flex; justify-content: space-between; align-items: center; gap: 0.5rem; margin-top: 1rem; }
+.btn-known { background: #4ecca3; color: #0f0e17; border: none; padding: 0.75rem 1.2rem; border-radius: 8px; font-weight: bold; cursor: pointer; font-size: 0.95rem; }
+.btn-unknown { background: #e94560; color: white; border: none; padding: 0.75rem 1.2rem; border-radius: 8px; font-weight: bold; cursor: pointer; font-size: 0.95rem; }
+.nav-btns { display: flex; gap: 0.5rem; }
+.nav-btns button { background: #1a1a2e; color: white; border: 1px solid #333; padding: 0.6rem 1rem; border-radius: 8px; cursor: pointer; font-size: 1.1rem; }
+.nav-btns button:disabled { opacity: 0.3; cursor: not-allowed; }
+
+.results { background: #16213e; border: 1px solid #0f3460; border-radius: 16px; padding: 2.5rem; margin-top: 2rem; }
+.results h2 { font-size: 1.8rem; margin-bottom: 1rem; }
+.results p { color: #a7a9be; margin-bottom: 0.5rem; font-size: 1rem; }
+.score { font-size: 3rem !important; font-weight: bold; color: #ff8906 !important; margin: 1rem 0 !important; }
+.result-btns { display: flex; gap: 1rem; justify-content: center; margin-top: 1.5rem; }
+.result-btns button { padding: 0.75rem 1.5rem; border-radius: 8px; font-weight: bold; cursor: pointer; border: none; font-size: 1rem; }
+.result-btns button:first-child { background: #0f3460; color: white; }
+.result-btns button:last-child { background: #ff8906; color: #0f0e17; }
